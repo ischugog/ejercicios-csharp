@@ -1,0 +1,14 @@
+C:\Users\dell9\HolaMundo\bin\Debug\net10.0\HolaMundo.exe
+C:\Users\dell9\HolaMundo\bin\Debug\net10.0\HolaMundo.deps.json
+C:\Users\dell9\HolaMundo\bin\Debug\net10.0\HolaMundo.runtimeconfig.json
+C:\Users\dell9\HolaMundo\bin\Debug\net10.0\HolaMundo.dll
+C:\Users\dell9\HolaMundo\bin\Debug\net10.0\HolaMundo.pdb
+C:\Users\dell9\HolaMundo\obj\Debug\net10.0\HolaMundo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dell9\HolaMundo\obj\Debug\net10.0\HolaMundo.AssemblyInfoInputs.cache
+C:\Users\dell9\HolaMundo\obj\Debug\net10.0\HolaMundo.AssemblyInfo.cs
+C:\Users\dell9\HolaMundo\obj\Debug\net10.0\HolaMundo.csproj.CoreCompileInputs.cache
+C:\Users\dell9\HolaMundo\obj\Debug\net10.0\HolaMundo.dll
+C:\Users\dell9\HolaMundo\obj\Debug\net10.0\refint\HolaMundo.dll
+C:\Users\dell9\HolaMundo\obj\Debug\net10.0\HolaMundo.pdb
+C:\Users\dell9\HolaMundo\obj\Debug\net10.0\HolaMundo.genruntimeconfig.cache
+C:\Users\dell9\HolaMundo\obj\Debug\net10.0\ref\HolaMundo.dll
